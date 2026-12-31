@@ -5,7 +5,7 @@ import shop
 
 db = shop.load()
 
-def sell_pen():
+def sell_item():
     ok = shop.sell(db, "Blue pen", 1)
     left = db["items"]["Blue pen"]["qty"]
     label.configure(text=f"Sold. {left} left" if ok else "Out of stock")
@@ -24,6 +24,12 @@ def add_new():
     shop.add_item(db, name, price, qty)
     label.configure(text=f"Saved {name}")
 
+def show_items():
+    text = ""
+    for name, item in db["items"].items():
+        text += f"{name}: Rs {item['price']}, {item['qty']} left\n"
+    list_label.configure(text=text)
+
 app = ctk.CTk()
 app.title("Shop Khata")
 app.geometry("300x400")
@@ -40,7 +46,9 @@ price_box.pack(pady=5)
 qty_box = ctk.CTkEntry(app, placeholder_text="Quantity")
 qty_box.pack(pady=5)
 
-ctk.CTkButton(app, text="Sell 1 Blue pen", command=sell_pen).pack()
+
+
+ctk.CTkButton(app, text="Sell 1 ", command=sell_item).pack()
 
 ctk.CTkButton(app, text="Add item", command=add_new).pack(pady=10)
 
