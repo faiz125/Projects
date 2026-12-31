@@ -1,0 +1,164 @@
+{
+  "items": {
+    "Blue pen": {
+      "price": 30,
+      "qty": 20
+    },
+    "maggi": {
+      "price": 30,
+      "qty": 50
+    }
+  },
+  "sales": [
+    {
+      "name": "Blue pen",
+      "qty": 2,
+      "total": 60
+    },
+    {
+      "name": "Blue pen",
+      "qty": 2,
+      "total": 60
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    },
+    {
+      "name": "Blue pen",
+      "qty": 1,
+      "total": 30
+    }
+  ]
+}
